@@ -5,7 +5,7 @@ layout: default
 
 # JAIB privacy policy
 
-Last updated: 17 November 2026 (beta).
+Last updated: 19 November 2026 (beta).
 
 ## In short
 
@@ -86,7 +86,7 @@ phone unless you choose to send or save it somewhere. JAIB's own small server is
   - send a "wrong result" report or diagnostics (which include how far you got setting up JAIB, as days since
     install, how many balances JAIB's weekly self-check corrected, as a count, and where in its code JAIB last closed
     because of an error, if it did) from your own email app, to the
-    JAIB team (ahmadsefik463@gmail.com).
+    JAIB team (hello@jaib.pk).
     You see exactly what is sent first and can untick any message. Messages, including bank and wallet emails JAIB
     read from your Gmail, are sent only as templates: the bank's
     wording with every name, amount, reference, account number, phone number, date, email and street address
@@ -155,14 +155,14 @@ everything:
    myaccount.google.com > Security > Your connections to third-party apps & services > JAIB > Delete all connections.
 3. **Backups and the second-phone link in your Google Drive**, if you turned them on and did not tick the box above:
    in Google Drive on the web, Settings > Manage apps > JAIB > Options > Delete hidden app data.
-4. **Reports or diagnostics you emailed to the JAIB team**: write to ahmadsefik463@gmail.com and ask for them to be
+4. **Reports or diagnostics you emailed to the JAIB team**: write to hello@jaib.pk and ask for them to be
    deleted; they are deleted within 30 days.
 
 5. **JAIB's plan server**: it holds only your install number, purchase token and check log, deleted on their own
-   after 90 days (or 90 days after a subscription ends). To have them deleted sooner, write to ahmadsefik463@gmail.com.
+   after 90 days (or 90 days after a subscription ends). To have them deleted sooner, write to hello@jaib.pk.
 
 JAIB keeps nothing else about you anywhere.
 
 ## Contact
 
-ahmadsefik463@gmail.com
+hello@jaib.pk
