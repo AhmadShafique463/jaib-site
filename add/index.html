@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- D17.62: the email is in this page's #fragment. Nothing here may send it anywhere: own files only, no connections. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>Add to JAIB</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/site.css?v=17">
+  <style>
+    .add { min-height: 100vh; display: flex; flex-direction: column; }
+    .add-top { padding: 18px 0; }
+    .add-top .mark { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
+    .add main { flex: 1; display: flex; align-items: center; padding: 8px 0 48px; }
+    .add section { max-width: 560px; margin-inline: auto; text-align: center; }
+    .add h1 { font-size: clamp(30px, 7vw, 44px); line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 12px; }
+    .add p { margin: 0 0 18px; color: var(--muted); }
+    .add .go { display: flex; align-items: center; justify-content: center; min-height: 60px; margin: 26px 0 22px; border-radius: 999px;
+      background: var(--brand); color: var(--brand-ink); font-weight: 800; font-size: 20px; text-decoration: none; }
+    .add .go:active { transform: scale(0.98); }
+    .add canvas { display: block; margin: 24px auto 18px; max-width: 100%; height: auto; border-radius: 14px; image-rendering: pixelated; }
+    .add .small { font-size: 14.5px; }
+    .add .small a { font-weight: 700; }
+  </style>
+  <script src="/assets/qr.js?v=1" defer></script>
+  <script src="/assets/add.js?v=1" defer></script>
+</head>
+<body class="add">
+  <header class="add-top">
+    <div class="wrap"><a class="mark" href="/"><img src="/assets/logo.png" alt="" width="34" height="34">JAIB</a></div>
+  </header>
+  <main>
+    <div class="wrap">
+      <section id="phone" hidden>
+        <h1>Open this email in JAIB</h1>
+        <p>JAIB opens and shows you the payment. Nothing is added until you confirm it.</p>
+        <a class="go" id="open" href="jaib://add">Open in JAIB</a>
+        <p class="small">Don't have JAIB? <a href="https://play.google.com/store/apps/details?id=pk.packistan.jaib" rel="noopener">Get it on Google Play</a></p>
+        <p class="small">The email is inside this link only. This page sends it nowhere.</p>
+      </section>
+      <section id="computer" hidden>
+        <h1>Open this on your phone</h1>
+        <p>Scan the code with your phone's camera. JAIB opens there and shows you the payment to confirm.</p>
+        <canvas id="qr" width="1" height="1" role="img" aria-label="QR code of this page's link"></canvas>
+        <p id="toolong" hidden>This email is too long for a code. Open it in the Gmail app on your phone and tap JAIB there.</p>
+        <p class="small">The code is drawn here in your browser. The email is inside this link only, and nothing is uploaded.</p>
+      </section>
+      <section id="none" hidden>
+        <h1>No email here</h1>
+        <p>This link has no email in it. Open a bank email in Gmail and tap JAIB.</p>
+        <p class="small"><a href="/gmail/">How JAIB for Gmail works</a></p>
+      </section>
+      <noscript>
+        <section>
+          <h1>Add to JAIB</h1>
+          <p>This page needs JavaScript to hand the email to JAIB. Turn it on, or open the email in the Gmail app on your phone and tap JAIB there.</p>
+        </section>
+      </noscript>
+    </div>
+  </main>
+</body>
+</html>
