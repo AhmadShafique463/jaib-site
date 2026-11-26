@@ -5,7 +5,7 @@ layout: default
 
 # JAIB privacy policy
 
-Last updated: 19 November 2026 (beta).
+Last updated: 26 November 2026 (beta).
 
 ## In short
 
@@ -84,8 +84,8 @@ phone unless you choose to send or save it somewhere. JAIB's own small server is
     install, how many balances JAIB's weekly self-check corrected, as a count, and where in its code JAIB last closed
     because of an error, if it did) from your own email app, to the
     JAIB team (hello@jaib.pk).
-    You see exactly what is sent first and can untick any message. Messages, including bank and wallet emails JAIB
-    read from your Gmail, are sent only as templates: the bank's
+    You see exactly what is sent first and can untick any message. Messages, including bank and wallet emails you
+    sent to JAIB from Gmail, are sent only as templates: the bank's
     wording with every name, amount, reference, account number, phone number, date, email and street address
     replaced (for example "Rs. {AMOUNT} sent to {NAME}"), with what JAIB did with them. They are used only to teach
     JAIB new message formats.
