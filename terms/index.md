@@ -6,7 +6,7 @@ layout: default
 
 # JAIB terms of service
 
-Last updated: 22 December 2026 (beta).
+Last updated: 23 December 2026.
 
 These terms are the agreement between you and JAIB, the app and its makers ("JAIB", "we"), for using the JAIB app for
 Android and this website. By installing or using JAIB you agree to them. If you do not agree, do not use JAIB. How JAIB
@@ -24,14 +24,14 @@ handles your data is in the [privacy policy](/privacy/), which is part of these 
 ## Who can use JAIB
 
 You must be at least 18, or have a parent's or guardian's permission to use JAIB. You must have the right to use the
-phone, the Google account and the email addresses you connect to JAIB. Use JAIB only for your own money, or money you
+phone, and any Google account you use for JAIB's Drive backup or second phone. Use JAIB only for your own money, or money you
 are allowed to keep a record of.
 
 ## What JAIB does and does not do
 
-- JAIB reads payment alerts from your notifications, the bank texts your messages app shows, and any message or
-  email text you paste or share with it. From them it makes a record of what you spent and
-  received, with budgets, goals, bills and reports.
+- JAIB reads payment alerts in your notifications, from the bank, wallet, shop, messages and email apps on its list and
+  any app you switch on, and any message or email text you paste or share with it. From them it makes a record of what
+  you spent and received, with budgets, goals, bills and reports. It is made for Pakistani banks and wallets.
 - JAIB does not hold, send, receive or move money, and is not connected to or endorsed by any bank or wallet. Names of
   banks and wallets belong to their owners.
 - JAIB is not a bank, an accountant, a tax adviser or a financial adviser. What it shows, including the JAIB Assistant's
@@ -47,7 +47,7 @@ and you can send us a "wrong result" report so JAIB learns.
 
 ## Your phone, your data, your backups
 
-- There is no JAIB account and no copy of your record on our servers. If you lose your phone, uninstall JAIB or delete
+- There is no JAIB account and no JAIB server, so we have no copy of your record. If you lose your phone, uninstall JAIB or delete
   its data without a backup, your record is gone, and we cannot bring it back.
 - Backups are encrypted with your passphrase. We cannot open them or reset the passphrase. Keep your passphrase and
   recovery key safe.
@@ -60,37 +60,32 @@ and you can send us a "wrong result" report so JAIB learns.
 JAIB has no access to your Gmail. It sees only the notifications your email app shows on your phone, and any email text
 you paste or share with it. The JAIB add-on for Gmail, offered with 0.2.43, is no longer available.
 
-## Plans, payments and ads
+## Price
 
-- JAIB has a free plan and paid plans (Hisaab and Khazana, see [jaib.pk/plans](/plans/)), sold as monthly subscriptions through Google Play. During
-  the beta every tester gets the beta plan, and nothing is charged.
-- Google Play takes the payment. Prices are shown in Google Play before you buy. Subscriptions renew each month until
-  you cancel; cancel in Google Play > Payments & subscriptions. Cancelling stops the next renewal; the plan stays until
-  the end of the month you paid for.
-- Refunds follow Google Play's refund policy. Ask Google Play first; you can also write to us.
-- If we change a price, Google Play tells you before it applies, and you can cancel.
-- The free plan shows a few non-personalised ads from Google. Paid plans have no ads.
+- Everything in JAIB is free for now. Nothing is on sale and JAIB shows no ads.
+- Paid plans or ads may come later. If they do, JAIB tells you in the app before they start, these terms and the
+  [privacy policy](/privacy/) change first, and you choose whether to pay. Nothing is ever charged without your agreement
+  in Google Play.
 
 ## Fair use
 
 Do not:
 
-- tamper with, repackage or reverse-engineer JAIB to unlock paid features, remove ads or get around its checks;
+- tamper with, repackage or reverse-engineer JAIB to get around its checks;
 - use JAIB to break the law, or to read messages or email accounts you are not allowed to read;
-- attack, overload or try to get into JAIB's plan server or this website;
+- attack, overload or try to get into this website;
 - copy JAIB's name, logo, design or code to make an app that looks like JAIB.
 
-## The beta
+## Changes to JAIB
 
-JAIB is in a closed beta on Google Play. Features can change, move to a paid plan or be removed, and some may not work
-as expected. Testers help by telling us what goes wrong. We may end the beta, or stop offering JAIB, at any time; if we
-stop, we will say so on [jaib.pk/updates](/updates/) and keep JAIB's delete and export working for as long as we can,
-so you can take your data out.
+JAIB is new and still growing. Features can change, move to a paid plan later or be removed, and some may not work as
+expected. We may stop offering JAIB at any time; if we do, we will say so on [jaib.pk/updates](/updates/) and keep JAIB's
+delete and export working for as long as we can, so you can take your data out.
 
 ## Other services
 
-JAIB uses services run by others: Google (Drive backups, Play, ads), Cloudflare (our plan server and
-exchange rates), and, if you turn on the Assistant, Hugging Face (the model download). Their own terms apply to them. We
+JAIB uses services run by others: Google (Play, and Drive backups or a second phone if you turn them
+on), jsDelivr and Cloudflare (public exchange rates), and, if you turn on the Assistant, Hugging Face (the model download). Their own terms apply to them. We
 are not responsible for those services or for your bank's or wallet's alerts.
 
 ## Ownership
@@ -112,8 +107,7 @@ have by law that cannot be limited.
 
 ## Ending
 
-You can stop using JAIB at any time: delete your data in the app and uninstall it, and cancel any subscription in
-Google Play. We may stop your access to paid features if you break the fair use rules above.
+You can stop using JAIB at any time: delete your data in the app and uninstall it.
 
 ## Changes to these terms
 
