@@ -6,7 +6,7 @@ layout: default
 
 # JAIB terms of service
 
-Last updated: 26 November 2026 (beta).
+Last updated: 22 December 2026 (beta).
 
 These terms are the agreement between you and JAIB, the app and its makers ("JAIB", "we"), for using the JAIB app for
 Android and this website. By installing or using JAIB you agree to them. If you do not agree, do not use JAIB. How JAIB
@@ -29,8 +29,8 @@ are allowed to keep a record of.
 
 ## What JAIB does and does not do
 
-- JAIB reads payment alerts from your notifications, the bank texts your messages app shows, and the emails from banks,
-  wallets and shops that you send it from Gmail with JAIB for Gmail. From them it makes a record of what you spent and
+- JAIB reads payment alerts from your notifications, the bank texts your messages app shows, and any message or
+  email text you paste or share with it. From them it makes a record of what you spent and
   received, with budgets, goals, bills and reports.
 - JAIB does not hold, send, receive or move money, and is not connected to or endorsed by any bank or wallet. Names of
   banks and wallets belong to their owners.
@@ -57,9 +57,8 @@ and you can send us a "wrong result" report so JAIB learns.
 
 ## Gmail
 
-JAIB does not sign in with Google or read your Gmail. JAIB for Gmail, an add-on you can add to Gmail, sees only the
-email you have open, when you tap JAIB, and passes it to JAIB on your phone when you tap Add to JAIB. Your Google
-account and Gmail are covered by Google's own terms. You can remove JAIB for Gmail in Gmail's settings at any time.
+JAIB has no access to your Gmail. It sees only the notifications your email app shows on your phone, and any email text
+you paste or share with it. The JAIB add-on for Gmail, offered with 0.2.43, is no longer available.
 
 ## Plans, payments and ads
 
@@ -90,7 +89,7 @@ so you can take your data out.
 
 ## Other services
 
-JAIB uses services run by others: Google (Gmail and JAIB for Gmail, Drive backups, Play, ads), Cloudflare (our plan server and
+JAIB uses services run by others: Google (Drive backups, Play, ads), Cloudflare (our plan server and
 exchange rates), and, if you turn on the Assistant, Hugging Face (the model download). Their own terms apply to them. We
 are not responsible for those services or for your bank's or wallet's alerts.
 

@@ -5,7 +5,7 @@ layout: default
 
 # JAIB privacy policy
 
-Last updated: 26 November 2026 (beta).
+Last updated: 22 December 2026 (beta).
 
 ## In short
 
@@ -34,13 +34,10 @@ phone unless you choose to send or save it somewhere. JAIB's own small server is
   can never be switched on. Switch an app off to stop at once; payments already recorded stay.
 - **A message you paste or share to JAIB.** It is read on the phone and waits in your Review Inbox for you to check. JAIB
   never adds it by itself.
-- **An email you send from Gmail with the JAIB add-on (since 0.2.43, D17.62).** JAIB does not read your Gmail and
-  does not ask you to sign in with Google. If you add the JAIB add-on to Gmail, it runs inside Gmail, only when you open
-  an email and tap JAIB, and it can see only that email (Google's permission "View your email messages when the
-  add-on is running"). It shows what JAIB reads in it and keeps nothing: no copy, no log, nothing sent to any JAIB
-  server. When you tap **Add to JAIB**, that one email is passed to the JAIB app on your phone inside the link itself
-  (after the `#`, the part of a link that browsers never send to a website), and waits in your Review Inbox for you to
-  check, like a message you share. Gmail on Android and iPhone does not show add-ons on emails in Spam.
+- **Not your Gmail.** JAIB has no access to your Gmail inbox and asks Google for none. It sees a bank email only when your
+  email app shows a notification for it (above), or when you paste or share its text. Earlier test versions could read
+  bank emails from Gmail after a Google sign-in (before 0.2.43), and 0.2.43 offered a Gmail add-on; both are gone. If you
+  used either, see "Deleting your data" for how to remove the access you gave.
 - **Files you pick**: a JAIB backup you restore.
 - **What you type to the JAIB Assistant (optional)**: it is understood by a model that runs on your phone. What you
   type, and the Assistant's answers, never leave the phone.
@@ -84,8 +81,8 @@ phone unless you choose to send or save it somewhere. JAIB's own small server is
     install, how many balances JAIB's weekly self-check corrected, as a count, and where in its code JAIB last closed
     because of an error, if it did) from your own email app, to the
     JAIB team (hello@jaib.pk).
-    You see exactly what is sent first and can untick any message. Messages, including bank and wallet emails you
-    sent to JAIB from Gmail, are sent only as templates: the bank's
+    You see exactly what is sent first and can untick any message. Messages, including bank and wallet emails,
+    are sent only as templates: the bank's
     wording with every name, amount, reference, account number, phone number, date, email and street address
     replaced (for example "Rs. {AMOUNT} sent to {NAME}"), with what JAIB did with them. They are used only to teach
     JAIB new message formats.
@@ -97,7 +94,8 @@ phone unless you choose to send or save it somewhere. JAIB's own small server is
 - **Your plan** (see below): a random install number, a few risk signals and, after a purchase, Google Play's purchase
   token, to JAIB's plan server.
 - **Ads** (see below): on the free plan, Google's ad library.
-- **Google**: the JAIB add-on runs inside Gmail, on Google's Apps Script, and reads only the email you open; Play may count crashes for users who share usage data with
+- **Google**: only if you turn on Drive backup or link a second phone, JAIB asks Google for access to its own hidden folder
+  in your Drive (above), and to nothing else; Play may count crashes for users who share usage data with
   developers. JAIB has no analytics or crash SDK.
 
 ## Your plan (subscriptions)
@@ -133,24 +131,23 @@ them.
 
 JAIB's use and transfer of information received from Google APIs to any other app will adhere to the
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the
-Limited Use requirements. The JAIB add-on reads only the email you have open in Gmail, when you tap JAIB, and keeps
-nothing; Add to JAIB passes that one email to your phone in the link itself. On the phone, it leaves only when you choose to
-send a report to the JAIB team from your own email app: you see each bank or wallet email first, as a template with
-every name, amount, number and address replaced, and can untick it. The JAIB team reads only the templates you send,
-and only to teach JAIB new bank email formats. Gmail data is not used for advertising, not sold, not shared with
-anyone else, and not used to train AI models.
+Limited Use requirements. The only Google access JAIB asks for is its own hidden folder in your Google Drive
+(`drive.appdata`), and only if you turn on Drive backup or link a second phone. JAIB cannot see your other Drive files,
+your Gmail or anything else in your Google account. What it puts in that folder is encrypted on your phone first and is
+used only to restore your backup or to pass payments between your own phones. It is not used for advertising, not sold,
+not shared with anyone else, and not used to train AI models.
 
 ## Deleting your data
 
-JAIB has no account on any server and does not sign you in with Google; the JAIB add-on in Gmail keeps nothing. JAIB's plan server keeps no money data; its records are deleted on their own (see "Your plan"). To delete
+JAIB has no account on any server. JAIB's plan server keeps no money data; its records are deleted on their own (see "Your plan"). To delete
 everything:
 
 1. **In JAIB: Menu > About > Delete all my data.** This removes every transaction, account, setting and key from
    the phone, unlinks your other phones, and, if you tick "Also delete my backups in Google Drive", deletes JAIB's
    backups there too; JAIB then says what it removed. Uninstalling JAIB removes what is on the phone only.
-2. **Remove the JAIB add-on or JAIB's access to your Google account**: in Gmail on the web, Settings > Add-ons >
-   JAIB > Uninstall, or myaccount.google.com > Security > Your connections to third-party apps & services > JAIB >
-   Delete all connections. (Versions before 0.2.43 read Gmail after a Google sign-in; the same page removes that access.)
+2. **Remove JAIB's access to your Google account**, if you gave it any: myaccount.google.com > Security > Your
+   connections to third-party apps & services > JAIB > Delete all connections. This also removes Gmail access given to a
+   version before 0.2.43. If you added the JAIB add-on to Gmail, remove it on gmail.com: Settings > Add-ons.
 3. **Backups and the second-phone link in your Google Drive**, if you turned them on and did not tick the box above:
    in Google Drive on the web, Settings > Manage apps > JAIB > Options > Delete hidden app data.
 4. **Reports or diagnostics you emailed to the JAIB team**: write to hello@jaib.pk and ask for them to be
